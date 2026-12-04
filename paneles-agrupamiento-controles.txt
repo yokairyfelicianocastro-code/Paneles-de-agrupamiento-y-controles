@@ -1,6 +1,0 @@
-﻿Compilación iniciada a las 7:45 p. m....
-1>------ Operación Compilar iniciada: Proyecto: Paneles-de-agrupamiento-y-controles, configuración: Debug Any CPU ------
-1>  Omitiendo analizadores para acelerar la compilación. Puede ejecutar los comandos "Build" o "Rebuild" para ejecutar los analizadores.
-1>  Paneles-de-agrupamiento-y-controles -> C:\Users\Usuario\source\repos\Paneles-de-agrupamiento-y-controles\Paneles-de-agrupamiento-y-controles\bin\Debug\net10.0-windows\Paneles-de-agrupamiento-y-controles.dll
-========== Compilación: 1 correcto, 0 erróneo, 0 actualizado, 0 omitido ==========
-========== Compilar completado a las 7:45 p. m. y tardó 06.568 segundos ==========
